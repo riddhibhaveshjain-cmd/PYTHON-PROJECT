@@ -29,6 +29,12 @@ def task():
         def view():
             print(f"Total task = {tasks}")
 
+        def delete():
+            del_val = input("Enter the task name you want to delete =")
+            if del_val in tasks:
+                ind = tasks.index(del_val)
+                del tasks[ind]
+                print(f"task {del_val} has been sucessfully deleted")
 
         if operation == 1:
             add()
@@ -39,6 +45,8 @@ def task():
         elif operation ==3:
             view()
 
+        elif operation ==4:
+            delete()
 task()
 
         
