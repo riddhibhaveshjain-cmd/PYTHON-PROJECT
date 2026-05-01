@@ -17,7 +17,19 @@ def task():
             tasks.append(add)
             print(f"Task {add} has been sucessfully added...")
 
+       
+        def update():
+            update_value = input("Enter the task name you want to update =")
+            if update_value in tasks:
+                up = input("Enter new task =")
+                ind = tasks.index(update_value)
+                tasks[ind] = up
+                print(f"Updated Task {up}")
+
         if operation == 1:
             add()
+
+        elif operation == 2:
+            update()
 
 task()
