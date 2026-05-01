@@ -36,6 +36,10 @@ def task():
                 del tasks[ind]
                 print(f"task {del_val} has been sucessfully deleted")
 
+        def exit():
+            print("closing the process")
+          
+
         if operation == 1:
             add()
 
@@ -47,6 +51,10 @@ def task():
 
         elif operation ==4:
             delete()
+
+        elif operation == 5:
+            exit()
+            break
 task()
 
         
