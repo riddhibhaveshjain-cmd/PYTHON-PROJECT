@@ -14,7 +14,7 @@ def task():
 
         def add():
             a = input("Enter the task you want to add =")
-            tasks.append(add)
+            tasks.append(a)
             print(f"Task {add} has been sucessfully added...")
 
        
@@ -26,10 +26,19 @@ def task():
                 tasks[ind] = up
                 print(f"Updated Task {up}")
 
+        def view():
+            print(f"Total task = {tasks}")
+
+
         if operation == 1:
             add()
 
         elif operation == 2:
             update()
 
+        elif operation ==3:
+            view()
+
 task()
+
+        
